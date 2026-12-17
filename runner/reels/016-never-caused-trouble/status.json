@@ -1,0 +1,30 @@
+{
+ "id": "016-never-caused-trouble",
+ "concept": "concepts/never-caused-trouble.md",
+ "step": "ready",
+ "passes": {
+  "script": 1,
+  "storyboard": 1
+ },
+ "flags": [
+  "LEGAL: medical+unsourced (L11-13 quiet kid gets missed)",
+  "LEGAL: medical (L9, L17 implies narrator has ADHD)",
+  "LEGAL: unsourced (own-experience school story L1-9)",
+  "LEGAL: unsourced (phone note habit L18-21)"
+ ],
+ "posts": {},
+ "history": [
+  {
+   "at": "2026-12-17 migrate",
+   "status": "qa-passed",
+   "note": "from step ready"
+  },
+  {
+   "at": "2026-12-17 16:12",
+   "status": "approved-to-post",
+   "note": "post gate: ok - user: all of the videos are fine"
+  }
+ ],
+ "legal": "tagged",
+ "status": "approved-to-post"
+}

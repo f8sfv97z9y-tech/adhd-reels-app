@@ -1,0 +1,30 @@
+{
+ "id": "015-window-kid",
+ "concept": "concepts/window-kid.md",
+ "step": "ready",
+ "passes": {
+  "storyboard": 1
+ },
+ "flags": [
+  "LEGAL: medical (L6-10 quiet kind of ADHD, goes inward)",
+  "LEGAL: unsourced (L3-5 own-experience school story)",
+  "LEGAL: unsourced (L11-13 own-experience meeting drift)",
+  "LEGAL: unsourced (L14-16 doodling keeps my head in the room)",
+  "audio slowed 5.5% via ffmpeg to reach 51s floor; original in audio.orig.mp3"
+ ],
+ "posts": {},
+ "history": [
+  {
+   "at": "2026-12-17 migrate",
+   "status": "qa-passed",
+   "note": "from step ready"
+  },
+  {
+   "at": "2026-12-17 16:12",
+   "status": "approved-to-post",
+   "note": "post gate: ok - user: all of the videos are fine"
+  }
+ ],
+ "legal": "tagged",
+ "status": "approved-to-post"
+}

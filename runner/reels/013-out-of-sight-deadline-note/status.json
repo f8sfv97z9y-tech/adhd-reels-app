@@ -1,0 +1,29 @@
+{
+ "id": "013-out-of-sight-deadline-note",
+ "concept": "concepts/out-of-sight-deadline-note.md",
+ "step": "ready",
+ "passes": {
+  "storyboard": 2
+ },
+ "flags": [
+  "LEGAL: medical (L14-15 my brain drops it)",
+  "LEGAL: unsourced (own-experience deadline story)",
+  "audio slowed 7% via ffmpeg to reach 51s floor; original in audio.orig.mp3",
+  "style: office scenes new flat look; character and text cards still old neon"
+ ],
+ "posts": {},
+ "history": [
+  {
+   "at": "2026-12-17 migrate",
+   "status": "qa-passed",
+   "note": "from step ready"
+  },
+  {
+   "at": "2026-12-17 16:12",
+   "status": "approved-to-post",
+   "note": "post gate: ok - user: all of the videos are fine"
+  }
+ ],
+ "legal": "tagged",
+ "status": "approved-to-post"
+}

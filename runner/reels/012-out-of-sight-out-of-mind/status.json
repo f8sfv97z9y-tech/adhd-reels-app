@@ -1,0 +1,29 @@
+{
+ "id": "012-out-of-sight-out-of-mind",
+ "concept": "concepts/out-of-sight-out-of-mind.md",
+ "step": "ready",
+ "passes": {
+  "storyboard": 1
+ },
+ "flags": [
+  "LEGAL: medical (L10-12 if I can't see it my brain drops it)",
+  "LEGAL: unsourced (own-experience apples story)",
+  "audio slowed 8.5% via ffmpeg to reach 51s floor; original in audio.orig.mp3",
+  "style: user finds the props childish, restyle pending screenshots"
+ ],
+ "posts": {},
+ "history": [
+  {
+   "at": "2026-12-17 migrate",
+   "status": "rendered",
+   "note": "from step ready"
+  },
+  {
+   "at": "2026-12-18 01:30",
+   "status": "approved-to-post",
+   "note": "post gate: user ordered scheduled post in chat"
+  }
+ ],
+ "legal": "tagged",
+ "status": "approved-to-post"
+}

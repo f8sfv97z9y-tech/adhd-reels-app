@@ -1,0 +1,37 @@
+name: post-reels
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: 'Dry run (no posting)'
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: post-reels
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure ffprobe
+        run: command -v ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Post due reels
+        working-directory: runner
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_API_HOST: ${{ secrets.IG_API_HOST }}
+          IG_API_VERSION: ${{ secrets.IG_API_VERSION }}
+        run: node tools/cloud-post.mjs ${{ github.event_name == 'workflow_dispatch' && inputs.dry && '--dry' || '' }}
+      - name: Save status
+        if: always()
+        run: |
+          git config user.name "reels-runner"; git config user.email "reels-runner@users.noreply.github.com"
+          git add runner/reels/*/status.json
+          git diff --cached --quiet || (git commit -m "runner: post status" && git pull --rebase -q && git push)

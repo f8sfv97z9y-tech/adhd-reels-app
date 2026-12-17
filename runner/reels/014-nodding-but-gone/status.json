@@ -1,0 +1,31 @@
+{
+ "id": "014-nodding-but-gone",
+ "concept": "concepts/nodding-but-gone.md",
+ "step": "ready",
+ "passes": {
+  "script": 1,
+  "storyboard": 0
+ },
+ "flags": [
+  "LEGAL: unsourced (own-experience coffee-chat story, L4-14)",
+  "LEGAL: medical (L7 brain quietly switched off)",
+  "LEGAL: medical (L15-16 this is quiet ADHD, the kind nobody can see)",
+  "LEGAL: medical (L17-18 body still, attention slips out the back door)",
+  "audio slowed 4.5% via ffmpeg to reach 51s floor; original in audio.orig.mp3"
+ ],
+ "posts": {},
+ "history": [
+  {
+   "at": "2026-12-17 migrate",
+   "status": "qa-passed",
+   "note": "from step ready"
+  },
+  {
+   "at": "2026-12-17 16:12",
+   "status": "approved-to-post",
+   "note": "post gate: ok - user: all of the videos are fine"
+  }
+ ],
+ "legal": "tagged",
+ "status": "approved-to-post"
+}
